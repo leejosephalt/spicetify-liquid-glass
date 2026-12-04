@@ -147,3 +147,14 @@ The upstream copyright and license are retained in the skill's
 [LICENSE](.agents/skills/apk-reverse/LICENSE). The imported files are unchanged;
 `UPSTREAM.json` records their provenance. This development tool is separate
 from the patch bundle and Android extension.
+
+## Liquid Glass navigation bar
+
+The Spotify Liquid Glass navigation bar patch and its `app.southstar21.extension.spotify`
+extension classes are ported from
+[southstar21dev/southstar21-patches](https://github.com/southstar21dev/southstar21-patches)
+(GPL-3.0). Parts of the southstar21-style glass drop (lens shader, movement, and
+pressed highlight) are adapted from
+[AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) by Kyant,
+Copyright 2025 Kyant, under the Apache License 2.0 (see
+`LICENSES/AndroidLiquidGlass-Apache-2.0.txt`).
