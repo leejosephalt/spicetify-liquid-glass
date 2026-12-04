@@ -6,6 +6,7 @@ import android.content.ContextWrapper;
 import android.graphics.Bitmap;
 import android.graphics.Color;
 import android.graphics.Rect;
+import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemClock;
@@ -43,6 +44,7 @@ final class BackdropSampler {
 
     /** Samples the strip of height {@code stripHeight} above {@code pillInAnchor}, rate limited. */
     void maybeSample(Rect pillInAnchor, int stripHeight) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return;
         long now = SystemClock.uptimeMillis();
         if (inFlight || now - lastRequest < INTERVAL_MS) return;
         Window window = windowOf(anchor.getContext());
